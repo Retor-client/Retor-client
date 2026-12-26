@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Retor – pobierz za darmo</title>
+<meta name="description" content="Retor: darmowy launcher i klient do Minecrafta 1.21.11 na Windows. Jeden plik, ponad 40 modułów, granie z kontem Microsoft albo bez logowania.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
@@ -52,6 +53,8 @@ h1 em{font:400 1.12em "Pinyon Script",cursive;color:var(--acc);letter-spacing:0;
 .h2{font-size:clamp(32px,4.5vw,48px);line-height:1.05;letter-spacing:-.03em;margin:0 0 12px;text-wrap:balance;text-align:center}
 .sub{color:var(--mut);text-align:center;margin:0 auto 40px;max-width:600px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px;margin-bottom:16px}
+.shots img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
 .card{border:1px solid var(--line);background:var(--bg2);border-radius:18px;padding:24px}
 .card svg{width:40px;height:40px;padding:9px;border-radius:12px;background:#2a2535;color:var(--acc)}
 .card h3{margin:16px 0 6px;font-size:20px}
@@ -78,7 +81,7 @@ footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);display:flex;
 </style>
 </head>
 <body>
-<div class="top">Retor v3 jest już dostępny — w pełni za darmo. <a href="#pobierz">Pobierz teraz</a></div>
+<div class="top">Retor 1.2.0 już jest: nowy wygląd i stabilniejsza gra. <a href="#pobierz">Pobierz teraz</a></div>
 
 <nav>
   <a class="pill logo" href="#">
@@ -92,60 +95,66 @@ footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);display:flex;
 
 <header class="hero">
   <svg class="hex" aria-hidden="true" width="100%" height="100%"><defs><pattern id="hx" width="56" height="97" patternUnits="userSpaceOnUse"><path d="M28 0 56 16v32L28 64 0 48V16zM28 64v33" fill="none" stroke="#2c2a33" stroke-width="1.3"/></pattern></defs><rect width="100%" height="100%" fill="url(#hx)"/></svg>
-  <span class="badge"><i class="dot"></i>Wersja 3 · darmowa, bez rejestracji</span>
+  <span class="badge"><i class="dot"></i>Wersja 1.2.0 dla Minecrafta 1.21.11</span>
   <h1>Pobierz <em>Retor</em> za darmo</h1>
-  <p class="lead">Jeden plik, zero opłat, zero kont. Ściągasz, uruchamiasz i grasz.</p>
+  <p class="lead">Launcher i klient do Minecrafta w jednym pliku. Ściągasz, uruchamiasz i grasz.</p>
   <div class="cta">
     <a class="btn main" href="#pobierz" data-dl>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Pobierz Retor v3</a>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Pobierz Retor 1.2.0</a>
     <a class="btn" href="#instalacja">Jak zainstalować?</a>
   </div>
 
   <div class="win" id="pobierz">
-    <div class="bar"><i></i><i></i><i></i><span>Retor_v3.exe</span></div>
+    <div class="bar"><i></i><i></i><i></i><span>retor-client.exe</span></div>
     <div class="wbody">
       <div class="ico"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#1a1330" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V4h7a4.5 4.5 0 0 1 0 9H6m7 0 5 7"/></svg></div>
       <div>
-        <h2>Retor v3</h2>
-        <div class="meta"><b>Windows 10 / 11</b><b>62 MB</b><b>Wersja 1.0.0.0</b><b>0 zł</b></div>
+        <h2>Retor 1.2.0</h2>
+        <div class="meta"><b>Windows 10 / 11</b><b>62 MB</b><b>Minecraft 1.21.11</b><b>0 zł</b></div>
       </div>
       <div class="prog" aria-hidden="true"><div></div></div>
-      <a class="btn main" style="grid-column:1/-1" href="#" data-dl>
+      <a class="btn main" style="grid-column:1/-1" href="https://github.com/Retor-client/Retor-client/releases/latest/download/retor-client.exe" data-dl>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Pobierz plik .exe</a>
-      <div class="hash">SHA-256:<code id="sha">43341B76DCC1CC81CF445ED0438B909D993E0A5485512B56DF79E017180F4089</code><button class="btn copy" id="cp" type="button">Kopiuj</button></div>
+      <div class="hash">SHA-256:<code id="sha">5CE8E88959028966BE6E6EAC5DDE1AD12784C8CCBE5F5596F6E05137DBB96091</code><button class="btn copy" id="cp" type="button">Kopiuj</button></div>
     </div>
   </div>
 </header>
 
 <section class="band" id="funkcje">
-  <h2 class="h2">Dlaczego Retor?</h2>
-  <p class="sub">Wszystko, czego potrzebujesz, w jednym pliku — bez instalatorów i bez płacenia.</p>
+  <h2 class="h2">Co jest w środku</h2>
+  <p class="sub">Tak wygląda launcher w wersji 1.2.0.</p>
+  <div class="shots">
+    <img src="launcher.png" width="1180" height="740" alt="Strona główna launchera Retor z przyciskiem Graj i wybraną wersją Minecraft 1.21.11">
+    <img src="moduly.png" width="1180" height="740" loading="lazy" alt="Lista modułów w launcherze z przełącznikami, między innymi FPS, koordynaty, ping i status zbroi">
+  </div>
   <div class="grid">
-    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><h3>Całkowicie za darmo</h3><p>Żadnych subskrypcji, kluczy ani ukrytych opłat. Pełna wersja dla każdego.</p></div>
-    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6M3 3l18 18"/></svg><h3>Bez rejestracji</h3><p>Nie zakładasz konta i nie podajesz maila. Pobierasz i od razu działa.</p></div>
-    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><h3>Jeden plik .exe</h3><p>Bez instalatora — wszystko spakowane w jednym pliku, który odpalasz dwuklikiem.</p></div>
-    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>Sprawdzalna suma</h3><p>Porównaj SHA-256 pobranego pliku z tym na stronie i masz pewność, że to oryginał.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h8M16 18h4"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="14" cy="18" r="2"/></svg><h3>Ponad 40 modułów</h3><p>HUD z FPS, pingiem i klawiszami, ESP, zoom, pora dnia, kosmetyki i więcej. Każdy ma swój klawisz i opcje.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>Pilnuje modów</h3><p>Wyłącza mody do innej wersji gry, zanim zatrzymają start. Pliki zostają na dysku.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><h3>Z kontem albo bez</h3><p>Zaloguj się przez Microsoft albo wpisz nick. Bez logowania zagrasz solo, w LAN i na serwerach offline.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><h3>Jeden plik .exe</h3><p>Bez instalatora. Minecrafta, Fabric i Javę launcher pobiera sam.</p></div>
   </div>
 </section>
 
 <section class="band" id="instalacja">
   <h2 class="h2">Instalacja w 4 krokach</h2>
-  <p class="sub">Plik nie ma jeszcze podpisu cyfrowego, więc Windows może wyświetlić ostrzeżenie. To normalne dla małych, darmowych programów.</p>
+  <p class="sub">Plik nie ma podpisu cyfrowego, więc Windows może wyświetlić ostrzeżenie. Uruchamiaj tylko plik pobrany z tej strony.</p>
   <ol class="steps">
-    <li><div><b>Pobierz plik</b><span>Kliknij „Pobierz Retor v3” i zapisz <kbd>Retor_v3.exe</kbd> na dysku.</span></div></li>
-    <li><div><b>Sprawdź sumę (opcjonalnie)</b><span>W PowerShell wpisz <kbd>Get-FileHash Retor_v3.exe</kbd> i porównaj wynik z SHA-256 powyżej.</span></div></li>
+    <li><div><b>Pobierz plik</b><span>Kliknij „Pobierz Retor 1.2.0” i zapisz <kbd>retor-client.exe</kbd> na dysku.</span></div></li>
+    <li><div><b>Sprawdź sumę (opcjonalnie)</b><span>W PowerShell wpisz <kbd>Get-FileHash retor-client.exe</kbd> i porównaj wynik z SHA-256 powyżej.</span></div></li>
     <li><div><b>Uruchom dwuklikiem</b><span>Jeśli pojawi się „System Windows ochronił ten komputer”, kliknij <kbd>Więcej informacji</kbd>, a potem <kbd>Uruchom mimo to</kbd>.</span></div></li>
-    <li><div><b>Gotowe</b><span>Retor startuje od razu — bez instalacji i bez logowania.</span></div></li>
+    <li><div><b>Kliknij „Graj”</b><span>Zaloguj się kontem Microsoft albo wpisz nick i graj bez logowania. Za pierwszym razem Retor sam pobierze Minecrafta, więc chwilę to potrwa.</span></div></li>
   </ol>
 </section>
 
 <section class="band" id="faq">
   <h2 class="h2">Częste pytania</h2>
-  <p class="sub">Nie ma tu Twojego pytania? Napisz do nas.</p>
+  <p class="sub">Nie ma tu Twojego pytania? <a href="https://github.com/Retor-client/Retor-client/issues">Napisz na GitHubie</a>.</p>
   <div class="faq">
     <details><summary>Czy Retor naprawdę jest darmowy?</summary><p>Tak. Pełna wersja jest za darmo, bez okresu próbnego i bez płatnych dodatków.</p></details>
-    <details><summary>Dlaczego Windows pokazuje ostrzeżenie?</summary><p>SmartScreen ostrzega przed każdym programem bez płatnego certyfikatu podpisu. Jeśli suma SHA-256 się zgadza, masz oryginalny plik.</p></details>
+    <details><summary>Dlaczego Windows pokazuje ostrzeżenie?</summary><p>SmartScreen ostrzega przed mało znanymi programami bez podpisu cyfrowego. Suma SHA-256 pozwala sprawdzić, że masz dokładnie ten plik, który jest na tej stronie.</p></details>
     <details><summary>Na jakim systemie działa?</summary><p>Na Windows 10 i Windows 11 (64-bit).</p></details>
+    <details><summary>Na jakiej wersji Minecrafta działają moduły?</summary><p>Tylko na 1.21.11. Inne wersje launcher też uruchomi, ale jako zwykłą grę z Twoimi modami.</p></details>
+    <details><summary>Czy mogę używać modułów na serwerach?</summary><p>Zależy od regulaminu serwera. Moduły takie jak Fly, Speed czy ESP są na wielu serwerach zabronione i można za nie dostać bana. Najbezpieczniej używać ich w singleplayerze i na własnym serwerze.</p></details>
     <details><summary>Czy muszę coś instalować?</summary><p>Nie. Wszystko jest w jednym pliku .exe, który uruchamiasz bezpośrednio.</p></details>
   </div>
 </section>
@@ -154,24 +163,17 @@ footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);display:flex;
   <div class="final">
     <h2 class="h2">Gotowy? Pobierz <em style="font:400 1.15em 'Pinyon Script',cursive;color:var(--acc)">Retor</em></h2>
     <p class="sub" style="margin-bottom:28px">62 MB · Windows 10 / 11 · 0 zł</p>
-    <a class="btn main" href="#" data-dl><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Pobierz za darmo</a>
+    <a class="btn main" href="https://github.com/Retor-client/Retor-client/releases/latest/download/retor-client.exe" data-dl><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Pobierz za darmo</a>
   </div>
 </section>
 
-<footer><span>© 2026 Retor</span><span>Darmowe oprogramowanie dla Windows</span></footer>
+<footer><span>© 2026 Retor</span><span>Nieoficjalny program. Nie jest powiązany z Mojang ani Microsoft.</span></footer>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
 {
-  /* Link do pliku ustawia się sam, gdy strona stoi na GitHub Pages:
-     https://NAZWA.github.io/REPO/  ->  https://github.com/NAZWA/REPO/releases/latest/download/Retor_v3.exe
-     Jeśli hostujesz gdzie indziej, wpisz tu własny adres. */
-  let DOWNLOAD_URL = "";
-  if (!DOWNLOAD_URL && /\.github\.io$/.test(location.hostname)) {
-    const user = location.hostname.split('.')[0];
-    const repo = location.pathname.split('/').filter(Boolean)[0] || (user + '.github.io');
-    DOWNLOAD_URL = 'https://github.com/' + user + '/' + repo + '/releases/latest/download/Retor_v3.exe';
-  }
+  /* Zawsze najnowszy plik z Releases na GitHubie. */
+  const DOWNLOAD_URL = 'https://github.com/Retor-client/Retor-client/releases/latest/download/retor-client.exe';
 
   const toast = document.getElementById('toast');
   let t;
